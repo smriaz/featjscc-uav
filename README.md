@@ -2,6 +2,8 @@
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/smriaz/featjscc-uav/blob/main/FeatJSCC_DINOv3_UAV.ipynb)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25124537.svg)](https://doi.org/10.5281/zenodo.25124537)
+
 Code for the paper:
 
 > "Feature-domain joint source-channel coding of DINOv3 patch tokens for UAV scene understanding".
