@@ -1,6 +1,6 @@
 # Feat-JSCC: feature-domain JSCC of DINOv3 patch tokens for UAV scene understanding
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR-USERNAME/featjscc-uav/blob/main/FeatJSCC_DINOv3_UAV.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/smriaz/featjscc-uav/blob/main/FeatJSCC_DINOv3_UAV.ipynb)
 
 Code for the paper:
 
