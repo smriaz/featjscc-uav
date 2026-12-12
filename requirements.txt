@@ -1,0 +1,10 @@
+torch>=2.1
+torchvision
+timm>=1.0.20
+huggingface_hub
+numpy
+pandas
+matplotlib
+pillow
+requests
+jupyter
