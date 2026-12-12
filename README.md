@@ -46,7 +46,7 @@ If you use this code, please cite the paper (the reference will be updated after
 ```bibtex
 @article{islam2026featjscc,
   title   = {Feature-domain joint source-channel coding of {DINOv3} patch tokens for {UAV} scene understanding},
-  author  = {Islam, S. M. Riazul and Kwak, Kyung-Sup},
+  author  = {Islam, S. M. Riazul, Mumtaz, Shahzad, and Kwak, Kyung-Sup},
   journal = {ICT Express},
   year    = {2026},
   note    = {Submitted}
