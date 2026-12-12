@@ -4,7 +4,7 @@
 
 Code for the paper:
 
-> S. M. Riazul Islam and Kyung-Sup Kwak, "Feature-domain joint source-channel coding of DINOv3 patch tokens for UAV scene understanding", submitted to *ICT Express*.
+> "Feature-domain joint source-channel coding of DINOv3 patch tokens for UAV scene understanding".
 
 A UAV runs a frozen DINOv3 ViT-S/16 backbone and sends its patch tokens, not the image, through a small learned joint source-channel codec (Feat-JSCC). The codec is trained without labels, only to reconstruct the tokens, so task heads trained once on clean tokens can be applied to the received ones. One codec adapts to the SNR and to the number of channel symbols per token (1 to 16).
 
